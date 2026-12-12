@@ -50,13 +50,13 @@ body {
 .market-indicator {
     width: 80px; height: 80px;
     border-radius: 50%;
-    background: #f59e0b;
+    background: #ef4444;
     display: flex; align-items: center; justify-content: center;
     font-size: 28px;
-    box-shadow: 0 0 30px #f59e0b55;
+    box-shadow: 0 0 30px #ef444455;
     flex-shrink: 0;
 }
-.market-info h2 { font-size: 22px; margin-bottom: 6px; color: #f59e0b; }
+.market-info h2 { font-size: 22px; margin-bottom: 6px; color: #ef4444; }
 .market-info p { font-size: 14px; color: #94a3b8; }
 
 /* 统计卡片 */
@@ -304,15 +304,15 @@ footer {
 
 <!-- 更新时间 -->
 <div class="update-bar">
-    数据更新时间：<b>2026-12-11 11:23:04</b> ｜ 数据来源：新浪财经 ｜ 共监控 <b>30</b> 只ETF
+    数据更新时间：<b>2026-12-12 08:50:04</b> ｜ 数据来源：新浪财经 ｜ 共监控 <b>30</b> 只ETF
 </div>
 
 <!-- 市场状态 -->
 <div class="market-state">
-    <div class="market-indicator">📈</div>
+    <div class="market-indicator">📉</div>
     <div class="market-info">
-        <h2>当前市场状态：震荡偏强</h2>
-        <p>沪深300在MA20上方但均线走平，震荡市为主，网格引擎优先</p>
+        <h2>当前市场状态：下跌趋势</h2>
+        <p>沪深300跌破MA20且均线向下，防守为主，降低仓位，关注货币ETF</p>
     </div>
 </div>
 
@@ -320,8 +320,8 @@ footer {
 <div class="stats">
     <div class="stat-card stat-total"><div class="num">30</div><div class="label">监控总数</div></div>
     <div class="stat-card stat-buy"><div class="num">5</div><div class="label">建议进场/可开网格</div></div>
-    <div class="stat-card stat-watch"><div class="num">14</div><div class="label">观望</div></div>
-    <div class="stat-card stat-avoid"><div class="num">11</div><div class="label">不建议/流动性不足</div></div>
+    <div class="stat-card stat-watch"><div class="num">9</div><div class="label">观望</div></div>
+    <div class="stat-card stat-avoid"><div class="num">16</div><div class="label">不建议/流动性不足</div></div>
 </div>
 
 <!-- 四引擎策略条件 -->
@@ -386,14 +386,14 @@ footer {
                 <span class="focus-signal">可开网格</span>
             </div>
             <div class="focus-body">
-                <div class="focus-metric"><span>现价</span><b>4.093</b></div>
-                <div class="focus-metric"><span>MA20</span><b>4.0739</b></div>
-                <div class="focus-metric"><span>偏离</span><b class="pos">+0.47%</b></div>
-                <div class="focus-metric"><span>量比</span><b>0.5</b></div>
-                <div class="focus-metric"><span>日均成交</span><b>69.24亿</b></div>
-                <div class="focus-metric"><span>5日涨跌</span><b class="neg">-0.87%</b></div>
+                <div class="focus-metric"><span>现价</span><b>4.067</b></div>
+                <div class="focus-metric"><span>MA20</span><b>4.073</b></div>
+                <div class="focus-metric"><span>偏离</span><b class="neg">-0.15%</b></div>
+                <div class="focus-metric"><span>量比</span><b>0.65</b></div>
+                <div class="focus-metric"><span>日均成交</span><b>46.32亿</b></div>
+                <div class="focus-metric"><span>5日涨跌</span><b class="neg">-0.32%</b></div>
             </div>
-            <div class="focus-reason">20日波动5.5%，价格处20日60%分位，日均成交69.24亿，适合网格（需核实PE分位<30%）</div>
+            <div class="focus-reason">20日波动5.5%，价格处20日48%分位，日均成交46.32亿，适合网格（需核实PE分位<30%）</div>
         </div>
         <div class="focus-card">
             <div class="focus-header" style="border-left:4px solid #ec4899">
@@ -404,14 +404,14 @@ footer {
                 <span class="focus-signal">可开网格</span>
             </div>
             <div class="focus-body">
-                <div class="focus-metric"><span>现价</span><b>2.355</b></div>
-                <div class="focus-metric"><span>MA20</span><b>2.3581</b></div>
-                <div class="focus-metric"><span>偏离</span><b class="neg">-0.13%</b></div>
-                <div class="focus-metric"><span>量比</span><b>0.92</b></div>
-                <div class="focus-metric"><span>日均成交</span><b>128.43亿</b></div>
-                <div class="focus-metric"><span>5日涨跌</span><b class="neg">-5.00%</b></div>
+                <div class="focus-metric"><span>现价</span><b>2.338</b></div>
+                <div class="focus-metric"><span>MA20</span><b>2.3529</b></div>
+                <div class="focus-metric"><span>偏离</span><b class="neg">-0.64%</b></div>
+                <div class="focus-metric"><span>量比</span><b>1.15</b></div>
+                <div class="focus-metric"><span>日均成交</span><b>119.68亿</b></div>
+                <div class="focus-metric"><span>5日涨跌</span><b class="neg">-1.35%</b></div>
             </div>
-            <div class="focus-reason">20日波动15.2%，价格处20日44%分位，日均成交128.43亿，适合网格（需核实PE分位<30%）</div>
+            <div class="focus-reason">20日波动15.3%，价格处20日39%分位，日均成交119.68亿，适合网格（需核实PE分位<30%）</div>
         </div>
         <div class="focus-card">
             <div class="focus-header" style="border-left:4px solid #ec4899">
@@ -422,14 +422,14 @@ footer {
                 <span class="focus-signal">可开网格</span>
             </div>
             <div class="focus-body">
-                <div class="focus-metric"><span>现价</span><b>2.722</b></div>
-                <div class="focus-metric"><span>MA20</span><b>2.7367</b></div>
-                <div class="focus-metric"><span>偏离</span><b class="neg">-0.54%</b></div>
-                <div class="focus-metric"><span>量比</span><b>1.13</b></div>
-                <div class="focus-metric"><span>日均成交</span><b>3.34亿</b></div>
-                <div class="focus-metric"><span>5日涨跌</span><b class="neg">-2.58%</b></div>
+                <div class="focus-metric"><span>现价</span><b>2.701</b></div>
+                <div class="focus-metric"><span>MA20</span><b>2.7324</b></div>
+                <div class="focus-metric"><span>偏离</span><b class="neg">-1.15%</b></div>
+                <div class="focus-metric"><span>量比</span><b>0.89</b></div>
+                <div class="focus-metric"><span>日均成交</span><b>3.05亿</b></div>
+                <div class="focus-metric"><span>5日涨跌</span><b class="neg">-0.74%</b></div>
             </div>
-            <div class="focus-reason">20日波动8.3%，价格处20日39%分位，日均成交3.34亿，适合网格（需核实PE分位<30%）</div>
+            <div class="focus-reason">20日波动8.3%，价格处20日29%分位，日均成交3.05亿，适合网格（需核实PE分位<30%）</div>
         </div>
         <div class="focus-card">
             <div class="focus-header" style="border-left:4px solid #ec4899">
@@ -440,14 +440,14 @@ footer {
                 <span class="focus-signal">可开网格</span>
             </div>
             <div class="focus-body">
-                <div class="focus-metric"><span>现价</span><b>1.034</b></div>
-                <div class="focus-metric"><span>MA20</span><b>1.0463</b></div>
-                <div class="focus-metric"><span>偏离</span><b class="neg">-1.17%</b></div>
-                <div class="focus-metric"><span>量比</span><b>0.95</b></div>
-                <div class="focus-metric"><span>日均成交</span><b>24.18亿</b></div>
-                <div class="focus-metric"><span>5日涨跌</span><b class="neg">-6.26%</b></div>
+                <div class="focus-metric"><span>现价</span><b>1.026</b></div>
+                <div class="focus-metric"><span>MA20</span><b>1.0431</b></div>
+                <div class="focus-metric"><span>偏离</span><b class="neg">-1.63%</b></div>
+                <div class="focus-metric"><span>量比</span><b>0.85</b></div>
+                <div class="focus-metric"><span>日均成交</span><b>21.23亿</b></div>
+                <div class="focus-metric"><span>5日涨跌</span><b class="neg">-2.29%</b></div>
             </div>
-            <div class="focus-reason">20日波动16.1%，价格处20日34%分位，日均成交24.18亿，适合网格（需核实PE分位<30%）</div>
+            <div class="focus-reason">20日波动16.2%，价格处20日29%分位，日均成交21.23亿，适合网格（需核实PE分位<30%）</div>
         </div>
         <div class="focus-card">
             <div class="focus-header" style="border-left:4px solid #ec4899">
@@ -458,14 +458,14 @@ footer {
                 <span class="focus-signal">可开网格</span>
             </div>
             <div class="focus-body">
-                <div class="focus-metric"><span>现价</span><b>4.275</b></div>
-                <div class="focus-metric"><span>MA20</span><b>4.2489</b></div>
-                <div class="focus-metric"><span>偏离</span><b class="pos">+0.61%</b></div>
-                <div class="focus-metric"><span>量比</span><b>0.85</b></div>
-                <div class="focus-metric"><span>日均成交</span><b>3.52亿</b></div>
-                <div class="focus-metric"><span>5日涨跌</span><b class="neg">-0.70%</b></div>
+                <div class="focus-metric"><span>现价</span><b>4.242</b></div>
+                <div class="focus-metric"><span>MA20</span><b>4.2481</b></div>
+                <div class="focus-metric"><span>偏离</span><b class="neg">-0.14%</b></div>
+                <div class="focus-metric"><span>量比</span><b>1.11</b></div>
+                <div class="focus-metric"><span>日均成交</span><b>3.44亿</b></div>
+                <div class="focus-metric"><span>5日涨跌</span><b class="neg">-0.35%</b></div>
             </div>
-            <div class="focus-reason">20日波动5.6%，价格处20日60%分位，日均成交3.52亿，适合网格（需核实PE分位<30%）</div>
+            <div class="focus-reason">20日波动5.6%，价格处20日46%分位，日均成交3.44亿，适合网格（需核实PE分位<30%）</div>
         </div>
 </div>
 
@@ -502,336 +502,336 @@ footer {
             <td class="code">513100</td>
             <td class="name">纳指ETF</td>
             <td class="engine-tag" style="color:#f59e0b">跨境T+0套利</td>
-            <td class="price">2.107</td>
-            <td class="ma20">2.134</td>
-            <td class="deviation neg">-1.27%</td>
-            <td class="volratio">0.87 <span class="vol-tag">平量</span></td>
-            <td class="amount">2.45亿</td>
+            <td class="price">2.055</td>
+            <td class="ma20">2.1252</td>
+            <td class="deviation neg">-3.31%</td>
+            <td class="volratio">1.11 <span class="vol-tag">平量</span></td>
+            <td class="amount">2.28亿</td>
             <td class="ma20-status down">✗ 跌破</td>
             <td class="signal signal-avoid">不建议</td>
-            <td class="reason">现价2.107低于MA20(2.134)，偏离-1.27%，均线之下不抄底</td>
+            <td class="reason">现价2.055低于MA20(2.1252)，偏离-3.31%，均线之下不抄底</td>
         </tr>
         <tr class="etf-row" data-engine="A" data-level="avoid">
             <td class="code">513500</td>
             <td class="name">标普500ETF</td>
             <td class="engine-tag" style="color:#f59e0b">跨境T+0套利</td>
-            <td class="price">2.546</td>
-            <td class="ma20">2.547</td>
-            <td class="deviation neg">-0.04%</td>
-            <td class="volratio">0.61 <span class="vol-tag">缩量</span></td>
-            <td class="amount">1.44亿</td>
+            <td class="price">2.528</td>
+            <td class="ma20">2.5402</td>
+            <td class="deviation neg">-0.48%</td>
+            <td class="volratio">1.52 <span class="vol-tag">放量</span></td>
+            <td class="amount">1.52亿</td>
             <td class="ma20-status down">✗ 跌破</td>
             <td class="signal signal-avoid">不建议</td>
-            <td class="reason">现价2.546低于MA20(2.547)，偏离-0.04%，均线之下不抄底</td>
+            <td class="reason">现价2.528低于MA20(2.5402)，偏离-0.48%，均线之下不抄底</td>
         </tr>
         <tr class="etf-row" data-engine="A" data-level="avoid">
             <td class="code">513130</td>
             <td class="name">恒生科技ETF</td>
             <td class="engine-tag" style="color:#f59e0b">跨境T+0套利</td>
-            <td class="price">0.44</td>
-            <td class="ma20">0.441</td>
-            <td class="deviation neg">-0.23%</td>
-            <td class="volratio">1.06 <span class="vol-tag">平量</span></td>
-            <td class="amount">21.01亿</td>
+            <td class="price">0.438</td>
+            <td class="ma20">0.4394</td>
+            <td class="deviation neg">-0.31%</td>
+            <td class="volratio">0.99 <span class="vol-tag">平量</span></td>
+            <td class="amount">20.35亿</td>
             <td class="ma20-status down">✗ 跌破</td>
             <td class="signal signal-avoid">不建议</td>
-            <td class="reason">现价0.44低于MA20(0.441)，偏离-0.23%，均线之下不抄底</td>
+            <td class="reason">现价0.438低于MA20(0.4394)，偏离-0.31%，均线之下不抄底</td>
         </tr>
         <tr class="etf-row" data-engine="A" data-level="avoid">
             <td class="code">159920</td>
             <td class="name">恒生ETF</td>
             <td class="engine-tag" style="color:#f59e0b">跨境T+0套利</td>
-            <td class="price">1.32</td>
-            <td class="ma20">1.3266</td>
-            <td class="deviation neg">-0.50%</td>
-            <td class="volratio">0.76 <span class="vol-tag">缩量</span></td>
-            <td class="amount">1.98亿</td>
+            <td class="price">1.305</td>
+            <td class="ma20">1.3226</td>
+            <td class="deviation neg">-1.33%</td>
+            <td class="volratio">1.37 <span class="vol-tag">放量</span></td>
+            <td class="amount">2.07亿</td>
             <td class="ma20-status down">✗ 跌破</td>
             <td class="signal signal-avoid">不建议</td>
-            <td class="reason">现价1.32低于MA20(1.3266)，偏离-0.5%，均线之下不抄底</td>
+            <td class="reason">现价1.305低于MA20(1.3226)，偏离-1.33%，均线之下不抄底</td>
         </tr>
         <tr class="etf-row" data-engine="A" data-level="avoid">
             <td class="code">513030</td>
             <td class="name">德国ETF</td>
             <td class="engine-tag" style="color:#f59e0b">跨境T+0套利</td>
-            <td class="price">1.721</td>
-            <td class="ma20">1.7234</td>
-            <td class="deviation neg">-0.14%</td>
-            <td class="volratio">0.98 <span class="vol-tag">平量</span></td>
-            <td class="amount">0.59亿</td>
+            <td class="price">1.666</td>
+            <td class="ma20">1.7134</td>
+            <td class="deviation neg">-2.77%</td>
+            <td class="volratio">1.73 <span class="vol-tag">放量</span></td>
+            <td class="amount">0.63亿</td>
             <td class="ma20-status down">✗ 跌破</td>
             <td class="signal signal-avoid">不建议</td>
-            <td class="reason">现价1.721低于MA20(1.7234)，偏离-0.14%，均线之下不抄底</td>
+            <td class="reason">现价1.666低于MA20(1.7134)，偏离-2.77%，均线之下不抄底</td>
         </tr>
         <tr class="etf-row" data-engine="A" data-level="avoid">
             <td class="code">513520</td>
             <td class="name">日经ETF</td>
             <td class="engine-tag" style="color:#f59e0b">跨境T+0套利</td>
-            <td class="price">2.001</td>
-            <td class="ma20">2.0052</td>
-            <td class="deviation neg">-0.21%</td>
-            <td class="volratio">1.2 <span class="vol-tag">平量</span></td>
-            <td class="amount">1.97亿</td>
+            <td class="price">1.942</td>
+            <td class="ma20">1.9979</td>
+            <td class="deviation neg">-2.80%</td>
+            <td class="volratio">0.76 <span class="vol-tag">缩量</span></td>
+            <td class="amount">1.65亿</td>
             <td class="ma20-status down">✗ 跌破</td>
             <td class="signal signal-avoid">不建议</td>
-            <td class="reason">现价2.001低于MA20(2.0052)，偏离-0.21%，均线之下不抄底</td>
+            <td class="reason">现价1.942低于MA20(1.9979)，偏离-2.8%，均线之下不抄底</td>
         </tr>
-        <tr class="etf-row" data-engine="A" data-level="watch">
+        <tr class="etf-row" data-engine="A" data-level="avoid">
             <td class="code">513050</td>
             <td class="name">中概互联ETF</td>
             <td class="engine-tag" style="color:#f59e0b">跨境T+0套利</td>
-            <td class="price">0.88</td>
-            <td class="ma20">0.8782</td>
-            <td class="deviation pos">+0.20%</td>
-            <td class="volratio">0.92 <span class="vol-tag">平量</span></td>
-            <td class="amount">21.48亿</td>
-            <td class="ma20-status up">✓ 站上</td>
-            <td class="signal signal-watch">观望</td>
-            <td class="reason">部分条件满足，等待更佳点</td>
+            <td class="price">0.874</td>
+            <td class="ma20">0.8752</td>
+            <td class="deviation neg">-0.14%</td>
+            <td class="volratio">0.85 <span class="vol-tag">平量</span></td>
+            <td class="amount">19.66亿</td>
+            <td class="ma20-status down">✗ 跌破</td>
+            <td class="signal signal-avoid">不建议</td>
+            <td class="reason">现价0.874低于MA20(0.8752)，偏离-0.14%，均线之下不抄底</td>
         </tr>
-        <tr class="etf-row" data-engine="A" data-level="watch">
+        <tr class="etf-row" data-engine="A" data-level="avoid">
             <td class="code">513080</td>
             <td class="name">法国ETF</td>
             <td class="engine-tag" style="color:#f59e0b">跨境T+0套利</td>
-            <td class="price">1.627</td>
-            <td class="ma20">1.6108</td>
-            <td class="deviation pos">+1.00%</td>
-            <td class="volratio">0.71 <span class="vol-tag">缩量</span></td>
-            <td class="amount">0.45亿</td>
-            <td class="ma20-status up">✓ 站上</td>
-            <td class="signal signal-watch">观望</td>
-            <td class="reason">部分条件满足，等待更佳点</td>
+            <td class="price">1.581</td>
+            <td class="ma20">1.6058</td>
+            <td class="deviation neg">-1.54%</td>
+            <td class="volratio">1.32 <span class="vol-tag">放量</span></td>
+            <td class="amount">0.49亿</td>
+            <td class="ma20-status down">✗ 跌破</td>
+            <td class="signal signal-avoid">不建议</td>
+            <td class="reason">现价1.581低于MA20(1.6058)，偏离-1.54%，均线之下不抄底</td>
         </tr>
         <tr class="etf-row" data-engine="A" data-level="avoid">
             <td class="code">513730</td>
             <td class="name">越南ETF</td>
             <td class="engine-tag" style="color:#f59e0b">跨境T+0套利</td>
-            <td class="price">0.972</td>
-            <td class="ma20">0.9751</td>
-            <td class="deviation neg">-0.31%</td>
-            <td class="volratio">0.81 <span class="vol-tag">缩量</span></td>
+            <td class="price">0.95</td>
+            <td class="ma20">0.9722</td>
+            <td class="deviation neg">-2.28%</td>
+            <td class="volratio">1.35 <span class="vol-tag">放量</span></td>
             <td class="amount">0.12亿</td>
             <td class="ma20-status down">✗ 跌破</td>
             <td class="signal signal-avoid">不建议</td>
-            <td class="reason">现价0.972低于MA20(0.9751)，偏离-0.31%，均线之下不抄底</td>
+            <td class="reason">现价0.95低于MA20(0.9722)，偏离-2.28%，均线之下不抄底</td>
         </tr>
         <tr class="etf-row" data-engine="A" data-level="avoid">
             <td class="code">513110</td>
             <td class="name">纳指科技ETF</td>
             <td class="engine-tag" style="color:#f59e0b">跨境T+0套利</td>
-            <td class="price">2.338</td>
-            <td class="ma20">2.359</td>
-            <td class="deviation neg">-0.89%</td>
-            <td class="volratio">0.91 <span class="vol-tag">平量</span></td>
-            <td class="amount">2.09亿</td>
+            <td class="price">2.26</td>
+            <td class="ma20">2.3489</td>
+            <td class="deviation neg">-3.78%</td>
+            <td class="volratio">1.88 <span class="vol-tag">放量</span></td>
+            <td class="amount">2.29亿</td>
             <td class="ma20-status down">✗ 跌破</td>
             <td class="signal signal-avoid">不建议</td>
-            <td class="reason">现价2.338低于MA20(2.359)，偏离-0.89%，均线之下不抄底</td>
+            <td class="reason">现价2.26低于MA20(2.3489)，偏离-3.78%，均线之下不抄底</td>
         </tr>
         <tr class="etf-row" data-engine="B" data-level="watch">
             <td class="code">511990</td>
             <td class="name">华宝添益</td>
             <td class="engine-tag" style="color:#06b6d4">债券节假日套利</td>
-            <td class="price">99.998</td>
-            <td class="ma20">100.0028</td>
-            <td class="deviation pos">-0.00%</td>
-            <td class="volratio">1.05 <span class="vol-tag">平量</span></td>
-            <td class="amount">121.94亿</td>
-            <td class="ma20-status down">✗ 跌破</td>
+            <td class="price">100.005</td>
+            <td class="ma20">100.0025</td>
+            <td class="deviation pos">+0.00%</td>
+            <td class="volratio">1.51 <span class="vol-tag">放量</span></td>
+            <td class="amount">124.58亿</td>
+            <td class="ma20-status up">✓ 站上</td>
             <td class="signal signal-watch">观望</td>
-            <td class="reason">当前(12-11)非长假窗口，作现金管理持有，长假前1周布局</td>
+            <td class="reason">当前(12-12)非长假窗口，作现金管理持有，长假前1周布局</td>
         </tr>
         <tr class="etf-row" data-engine="B" data-level="watch">
             <td class="code">511880</td>
             <td class="name">银华日利</td>
             <td class="engine-tag" style="color:#06b6d4">债券节假日套利</td>
-            <td class="price">101.04</td>
-            <td class="ma20">101.0122</td>
-            <td class="deviation pos">+0.03%</td>
-            <td class="volratio">1.0 <span class="vol-tag">平量</span></td>
-            <td class="amount">253.18亿</td>
+            <td class="price">101.055</td>
+            <td class="ma20">101.0156</td>
+            <td class="deviation pos">+0.04%</td>
+            <td class="volratio">1.05 <span class="vol-tag">平量</span></td>
+            <td class="amount">258.05亿</td>
             <td class="ma20-status up">✓ 站上</td>
             <td class="signal signal-watch">观望</td>
-            <td class="reason">当前(12-11)非长假窗口，作现金管理持有，长假前1周布局</td>
+            <td class="reason">当前(12-12)非长假窗口，作现金管理持有，长假前1周布局</td>
         </tr>
         <tr class="etf-row" data-engine="B" data-level="watch">
             <td class="code">511620</td>
             <td class="name">海富通短融</td>
             <td class="engine-tag" style="color:#06b6d4">债券节假日套利</td>
-            <td class="price">100.004</td>
+            <td class="price">100.016</td>
             <td class="ma20">100.0105</td>
-            <td class="deviation neg">-0.01%</td>
-            <td class="volratio">0.5 <span class="vol-tag">缩量</span></td>
-            <td class="amount">0.4亿</td>
-            <td class="ma20-status down">✗ 跌破</td>
+            <td class="deviation pos">+0.01%</td>
+            <td class="volratio">1.13 <span class="vol-tag">平量</span></td>
+            <td class="amount">0.38亿</td>
+            <td class="ma20-status up">✓ 站上</td>
             <td class="signal signal-watch">观望</td>
-            <td class="reason">当前(12-11)非长假窗口，作现金管理持有，长假前1周布局</td>
+            <td class="reason">当前(12-12)非长假窗口，作现金管理持有，长假前1周布局</td>
         </tr>
         <tr class="etf-row" data-engine="B" data-level="watch">
             <td class="code">511520</td>
             <td class="name">政金债ETF</td>
             <td class="engine-tag" style="color:#06b6d4">债券节假日套利</td>
-            <td class="price">119.599</td>
-            <td class="ma20">119.1712</td>
-            <td class="deviation pos">+0.36%</td>
-            <td class="volratio">1.28 <span class="vol-tag">放量</span></td>
-            <td class="amount">18.34亿</td>
+            <td class="price">119.693</td>
+            <td class="ma20">119.2009</td>
+            <td class="deviation pos">+0.41%</td>
+            <td class="volratio">1.33 <span class="vol-tag">放量</span></td>
+            <td class="amount">19.57亿</td>
             <td class="ma20-status up">✓ 站上</td>
             <td class="signal signal-watch">观望</td>
-            <td class="reason">当前(12-11)非长假窗口，作现金管理持有，长假前1周布局</td>
+            <td class="reason">当前(12-12)非长假窗口，作现金管理持有，长假前1周布局</td>
         </tr>
         <tr class="etf-row" data-engine="B" data-level="watch">
             <td class="code">511260</td>
             <td class="name">十年国债ETF</td>
             <td class="engine-tag" style="color:#06b6d4">债券节假日套利</td>
-            <td class="price">136.734</td>
-            <td class="ma20">136.1012</td>
-            <td class="deviation pos">+0.46%</td>
-            <td class="volratio">0.38 <span class="vol-tag">缩量</span></td>
-            <td class="amount">27.96亿</td>
+            <td class="price">136.781</td>
+            <td class="ma20">136.146</td>
+            <td class="deviation pos">+0.47%</td>
+            <td class="volratio">1.58 <span class="vol-tag">放量</span></td>
+            <td class="amount">28.29亿</td>
             <td class="ma20-status up">✓ 站上</td>
             <td class="signal signal-watch">观望</td>
-            <td class="reason">当前(12-11)非长假窗口，作现金管理持有，长假前1周布局</td>
+            <td class="reason">当前(12-12)非长假窗口，作现金管理持有，长假前1周布局</td>
         </tr>
-        <tr class="etf-row" data-engine="C" data-level="watch">
+        <tr class="etf-row" data-engine="C" data-level="avoid">
             <td class="code">518880</td>
             <td class="name">华安黄金ETF</td>
             <td class="engine-tag" style="color:#eab308">黄金宏观套利</td>
-            <td class="price">7.709</td>
-            <td class="ma20">7.5423</td>
-            <td class="deviation pos">+2.21%</td>
-            <td class="volratio">1.21 <span class="vol-tag">放量</span></td>
-            <td class="amount">43.86亿</td>
-            <td class="ma20-status up">✓ 站上</td>
-            <td class="signal signal-watch">观望</td>
-            <td class="reason">趋势未明确，等MA20方向确认</td>
+            <td class="price">7.473</td>
+            <td class="ma20">7.5183</td>
+            <td class="deviation neg">-0.60%</td>
+            <td class="volratio">1.13 <span class="vol-tag">平量</span></td>
+            <td class="amount">45.27亿</td>
+            <td class="ma20-status down">✗ 跌破</td>
+            <td class="signal signal-avoid">不建议</td>
+            <td class="reason">金价跌破MA20(7.5183)，趋势或拐头，不抄底</td>
         </tr>
-        <tr class="etf-row" data-engine="C" data-level="watch">
+        <tr class="etf-row" data-engine="C" data-level="avoid">
             <td class="code">159937</td>
             <td class="name">博时黄金ETF</td>
             <td class="engine-tag" style="color:#eab308">黄金宏观套利</td>
-            <td class="price">7.691</td>
-            <td class="ma20">7.5248</td>
-            <td class="deviation pos">+2.21%</td>
-            <td class="volratio">1.26 <span class="vol-tag">放量</span></td>
-            <td class="amount">8.62亿</td>
-            <td class="ma20-status up">✓ 站上</td>
-            <td class="signal signal-watch">观望</td>
-            <td class="reason">趋势未明确，等MA20方向确认</td>
+            <td class="price">7.459</td>
+            <td class="ma20">7.5009</td>
+            <td class="deviation neg">-0.56%</td>
+            <td class="volratio">1.32 <span class="vol-tag">放量</span></td>
+            <td class="amount">9.18亿</td>
+            <td class="ma20-status down">✗ 跌破</td>
+            <td class="signal signal-avoid">不建议</td>
+            <td class="reason">金价跌破MA20(7.5009)，趋势或拐头，不抄底</td>
         </tr>
-        <tr class="etf-row" data-engine="C" data-level="watch">
+        <tr class="etf-row" data-engine="C" data-level="avoid">
             <td class="code">518800</td>
             <td class="name">黄金基金ETF</td>
             <td class="engine-tag" style="color:#eab308">黄金宏观套利</td>
-            <td class="price">8.082</td>
-            <td class="ma20">7.9079</td>
-            <td class="deviation pos">+2.20%</td>
-            <td class="volratio">1.01 <span class="vol-tag">平量</span></td>
-            <td class="amount">9.62亿</td>
-            <td class="ma20-status up">✓ 站上</td>
-            <td class="signal signal-watch">观望</td>
-            <td class="reason">趋势未明确，等MA20方向确认</td>
+            <td class="price">7.831</td>
+            <td class="ma20">7.8824</td>
+            <td class="deviation neg">-0.65%</td>
+            <td class="volratio">0.81 <span class="vol-tag">缩量</span></td>
+            <td class="amount">9.14亿</td>
+            <td class="ma20-status down">✗ 跌破</td>
+            <td class="signal signal-avoid">不建议</td>
+            <td class="reason">金价跌破MA20(7.8824)，趋势或拐头，不抄底</td>
         </tr>
         <tr class="etf-row" data-engine="D" data-level="buy">
             <td class="code">510300</td>
             <td class="name">沪深300ETF</td>
             <td class="engine-tag" style="color:#ec4899">宽基网格自动化</td>
-            <td class="price">4.093</td>
-            <td class="ma20">4.0739</td>
-            <td class="deviation pos">+0.47%</td>
-            <td class="volratio">0.5 <span class="vol-tag">缩量</span></td>
-            <td class="amount">69.24亿</td>
-            <td class="ma20-status up">✓ 站上</td>
+            <td class="price">4.067</td>
+            <td class="ma20">4.073</td>
+            <td class="deviation neg">-0.15%</td>
+            <td class="volratio">0.65 <span class="vol-tag">缩量</span></td>
+            <td class="amount">46.32亿</td>
+            <td class="ma20-status down">✗ 跌破</td>
             <td class="signal signal-buy">可开网格</td>
-            <td class="reason">20日波动5.5%，价格处20日60%分位，日均成交69.24亿，适合网格（需核实PE分位<30%）</td>
+            <td class="reason">20日波动5.5%，价格处20日48%分位，日均成交46.32亿，适合网格（需核实PE分位<30%）</td>
         </tr>
         <tr class="etf-row" data-engine="D" data-level="watch">
             <td class="code">510500</td>
             <td class="name">中证500ETF</td>
             <td class="engine-tag" style="color:#ec4899">宽基网格自动化</td>
-            <td class="price">6.6</td>
-            <td class="ma20">6.3595</td>
-            <td class="deviation pos">+3.78%</td>
-            <td class="volratio">0.94 <span class="vol-tag">平量</span></td>
-            <td class="amount">45.23亿</td>
+            <td class="price">6.533</td>
+            <td class="ma20">6.3614</td>
+            <td class="deviation pos">+2.70%</td>
+            <td class="volratio">0.87 <span class="vol-tag">平量</span></td>
+            <td class="amount">36.86亿</td>
             <td class="ma20-status up">✓ 站上</td>
             <td class="signal signal-watch">观望</td>
-            <td class="reason">波动充足但价格处20日95%高位，等回调再开网格</td>
+            <td class="reason">波动充足但价格处20日86%高位，等回调再开网格</td>
         </tr>
         <tr class="etf-row" data-engine="D" data-level="buy">
             <td class="code">159915</td>
             <td class="name">创业板ETF</td>
             <td class="engine-tag" style="color:#ec4899">宽基网格自动化</td>
-            <td class="price">2.355</td>
-            <td class="ma20">2.3581</td>
-            <td class="deviation neg">-0.13%</td>
-            <td class="volratio">0.92 <span class="vol-tag">平量</span></td>
-            <td class="amount">128.43亿</td>
+            <td class="price">2.338</td>
+            <td class="ma20">2.3529</td>
+            <td class="deviation neg">-0.64%</td>
+            <td class="volratio">1.15 <span class="vol-tag">平量</span></td>
+            <td class="amount">119.68亿</td>
             <td class="ma20-status down">✗ 跌破</td>
             <td class="signal signal-buy">可开网格</td>
-            <td class="reason">20日波动15.2%，价格处20日44%分位，日均成交128.43亿，适合网格（需核实PE分位<30%）</td>
+            <td class="reason">20日波动15.3%，价格处20日39%分位，日均成交119.68亿，适合网格（需核实PE分位<30%）</td>
         </tr>
         <tr class="etf-row" data-engine="D" data-level="watch">
             <td class="code">588000</td>
             <td class="name">科创50ETF</td>
             <td class="engine-tag" style="color:#ec4899">宽基网格自动化</td>
-            <td class="price">1.47</td>
-            <td class="ma20">1.3779</td>
-            <td class="deviation pos">+6.69%</td>
-            <td class="volratio">1.32 <span class="vol-tag">放量</span></td>
-            <td class="amount">114.73亿</td>
+            <td class="price">1.427</td>
+            <td class="ma20">1.3815</td>
+            <td class="deviation pos">+3.29%</td>
+            <td class="volratio">0.91 <span class="vol-tag">平量</span></td>
+            <td class="amount">109.32亿</td>
             <td class="ma20-status up">✓ 站上</td>
             <td class="signal signal-watch">观望</td>
-            <td class="reason">波动充足但价格处20日89%高位，等回调再开网格</td>
+            <td class="reason">波动充足但价格处20日73%高位，等回调再开网格</td>
         </tr>
         <tr class="etf-row" data-engine="D" data-level="avoid">
             <td class="code">510050</td>
             <td class="name">上证50ETF</td>
             <td class="engine-tag" style="color:#ec4899">宽基网格自动化</td>
-            <td class="price">2.892</td>
-            <td class="ma20">2.8978</td>
-            <td class="deviation neg">-0.20%</td>
-            <td class="volratio">0.78 <span class="vol-tag">缩量</span></td>
-            <td class="amount">22.49亿</td>
+            <td class="price">2.87</td>
+            <td class="ma20">2.8968</td>
+            <td class="deviation neg">-0.93%</td>
+            <td class="volratio">0.96 <span class="vol-tag">平量</span></td>
+            <td class="amount">19.03亿</td>
             <td class="ma20-status down">✗ 跌破</td>
             <td class="signal signal-avoid">不建议</td>
-            <td class="reason">20日波动仅3.9%，空间不足，网格收益有限</td>
+            <td class="reason">20日波动仅4.0%，空间不足，网格收益有限</td>
         </tr>
         <tr class="etf-row" data-engine="D" data-level="watch">
             <td class="code">512100</td>
             <td class="name">中证1000ETF</td>
             <td class="engine-tag" style="color:#ec4899">宽基网格自动化</td>
-            <td class="price">2.518</td>
-            <td class="ma20">2.4519</td>
-            <td class="deviation pos">+2.70%</td>
-            <td class="volratio">0.97 <span class="vol-tag">平量</span></td>
-            <td class="amount">54.29亿</td>
+            <td class="price">2.503</td>
+            <td class="ma20">2.448</td>
+            <td class="deviation pos">+2.25%</td>
+            <td class="volratio">0.78 <span class="vol-tag">缩量</span></td>
+            <td class="amount">49.85亿</td>
             <td class="ma20-status up">✓ 站上</td>
             <td class="signal signal-watch">观望</td>
-            <td class="reason">波动充足但价格处20日81%高位，等回调再开网格</td>
+            <td class="reason">波动充足但价格处20日79%高位，等回调再开网格</td>
         </tr>
         <tr class="etf-row" data-engine="D" data-level="buy">
             <td class="code">159901</td>
             <td class="name">深证100ETF</td>
             <td class="engine-tag" style="color:#ec4899">宽基网格自动化</td>
-            <td class="price">2.722</td>
-            <td class="ma20">2.7367</td>
-            <td class="deviation neg">-0.54%</td>
-            <td class="volratio">1.13 <span class="vol-tag">平量</span></td>
-            <td class="amount">3.34亿</td>
+            <td class="price">2.701</td>
+            <td class="ma20">2.7324</td>
+            <td class="deviation neg">-1.15%</td>
+            <td class="volratio">0.89 <span class="vol-tag">平量</span></td>
+            <td class="amount">3.05亿</td>
             <td class="ma20-status down">✗ 跌破</td>
             <td class="signal signal-buy">可开网格</td>
-            <td class="reason">20日波动8.3%，价格处20日39%分位，日均成交3.34亿，适合网格（需核实PE分位<30%）</td>
+            <td class="reason">20日波动8.3%，价格处20日29%分位，日均成交3.05亿，适合网格（需核实PE分位<30%）</td>
         </tr>
         <tr class="etf-row" data-engine="D" data-level="avoid">
             <td class="code">510880</td>
             <td class="name">红利ETF</td>
             <td class="engine-tag" style="color:#ec4899">宽基网格自动化</td>
-            <td class="price">3.422</td>
-            <td class="ma20">3.4022</td>
-            <td class="deviation pos">+0.58%</td>
-            <td class="volratio">1.17 <span class="vol-tag">平量</span></td>
-            <td class="amount">4.59亿</td>
+            <td class="price">3.412</td>
+            <td class="ma20">3.4041</td>
+            <td class="deviation pos">+0.23%</td>
+            <td class="volratio">0.84 <span class="vol-tag">缩量</span></td>
+            <td class="amount">4.57亿</td>
             <td class="ma20-status up">✓ 站上</td>
             <td class="signal signal-avoid">不建议</td>
             <td class="reason">20日波动仅2.0%，空间不足，网格收益有限</td>
@@ -840,53 +840,53 @@ footer {
             <td class="code">560050</td>
             <td class="name">MSCI中国A50ETF</td>
             <td class="engine-tag" style="color:#ec4899">宽基网格自动化</td>
-            <td class="price">0.926</td>
-            <td class="ma20">0.9275</td>
-            <td class="deviation neg">-0.17%</td>
-            <td class="volratio">1.14 <span class="vol-tag">平量</span></td>
-            <td class="amount">0.37亿</td>
+            <td class="price">0.921</td>
+            <td class="ma20">0.9269</td>
+            <td class="deviation neg">-0.64%</td>
+            <td class="volratio">0.91 <span class="vol-tag">平量</span></td>
+            <td class="amount">0.33亿</td>
             <td class="ma20-status down">✗ 跌破</td>
             <td class="signal signal-avoid">不建议</td>
-            <td class="reason">5日日均成交仅0.37亿，低于1亿底线</td>
+            <td class="reason">5日日均成交仅0.33亿，低于1亿底线</td>
         </tr>
         <tr class="etf-row" data-engine="D" data-level="buy">
             <td class="code">159949</td>
             <td class="name">创业板50ETF</td>
             <td class="engine-tag" style="color:#ec4899">宽基网格自动化</td>
-            <td class="price">1.034</td>
-            <td class="ma20">1.0463</td>
-            <td class="deviation neg">-1.17%</td>
-            <td class="volratio">0.95 <span class="vol-tag">平量</span></td>
-            <td class="amount">24.18亿</td>
+            <td class="price">1.026</td>
+            <td class="ma20">1.0431</td>
+            <td class="deviation neg">-1.63%</td>
+            <td class="volratio">0.85 <span class="vol-tag">平量</span></td>
+            <td class="amount">21.23亿</td>
             <td class="ma20-status down">✗ 跌破</td>
             <td class="signal signal-buy">可开网格</td>
-            <td class="reason">20日波动16.1%，价格处20日34%分位，日均成交24.18亿，适合网格（需核实PE分位<30%）</td>
+            <td class="reason">20日波动16.2%，价格处20日29%分位，日均成交21.23亿，适合网格（需核实PE分位<30%）</td>
         </tr>
         <tr class="etf-row" data-engine="D" data-level="buy">
             <td class="code">510330</td>
             <td class="name">华夏沪深300ETF</td>
             <td class="engine-tag" style="color:#ec4899">宽基网格自动化</td>
-            <td class="price">4.275</td>
-            <td class="ma20">4.2489</td>
-            <td class="deviation pos">+0.61%</td>
-            <td class="volratio">0.85 <span class="vol-tag">平量</span></td>
-            <td class="amount">3.52亿</td>
-            <td class="ma20-status up">✓ 站上</td>
+            <td class="price">4.242</td>
+            <td class="ma20">4.2481</td>
+            <td class="deviation neg">-0.14%</td>
+            <td class="volratio">1.11 <span class="vol-tag">平量</span></td>
+            <td class="amount">3.44亿</td>
+            <td class="ma20-status down">✗ 跌破</td>
             <td class="signal signal-buy">可开网格</td>
-            <td class="reason">20日波动5.6%，价格处20日60%分位，日均成交3.52亿，适合网格（需核实PE分位<30%）</td>
+            <td class="reason">20日波动5.6%，价格处20日46%分位，日均成交3.44亿，适合网格（需核实PE分位<30%）</td>
         </tr>
         <tr class="etf-row" data-engine="D" data-level="watch">
             <td class="code">159922</td>
             <td class="name">嘉实中证500ETF</td>
             <td class="engine-tag" style="color:#ec4899">宽基网格自动化</td>
-            <td class="price">2.676</td>
-            <td class="ma20">2.581</td>
-            <td class="deviation pos">+3.68%</td>
-            <td class="volratio">0.66 <span class="vol-tag">缩量</span></td>
-            <td class="amount">14.17亿</td>
+            <td class="price">2.653</td>
+            <td class="ma20">2.5817</td>
+            <td class="deviation pos">+2.76%</td>
+            <td class="volratio">0.24 <span class="vol-tag">缩量</span></td>
+            <td class="amount">13.87亿</td>
             <td class="ma20-status up">✓ 站上</td>
             <td class="signal signal-watch">观望</td>
-            <td class="reason">波动充足但价格处20日95%高位，等回调再开网格</td>
+            <td class="reason">波动充足但价格处20日87%高位，等回调再开网格</td>
         </tr>
 </tbody>
 </table>
@@ -895,11 +895,11 @@ footer {
 <!-- 操作建议 -->
 <h2 class="section-title">💡 今日操作建议</h2>
 <div class="advice-box">
-    <h3>基于当前市场状态（震荡偏强）的配置建议</h3>
+    <h3>基于当前市场状态（下跌趋势）的配置建议</h3>
     <ul>
-        <li><b>市场判断：</b>沪深300在MA20上方但均线走平，震荡市为主，网格引擎优先</li>
-        <li><b>优先引擎：</b>宽基网格自动化</li>
-        <li><b>仓位建议：</b>网格仓50%，趋势仓20%，现金30%</li>
+        <li><b>市场判断：</b>沪深300跌破MA20且均线向下，防守为主，降低仓位，关注货币ETF</li>
+        <li><b>优先引擎：</b>债券/货币ETF防守</li>
+        <li><b>仓位建议：</b>货币/债券仓60%，网格仓20%，现金20%</li>
         <li><b>重点关注：</b>沪深300ETF、创业板ETF、深证100ETF、创业板50ETF、华夏沪深300ETF 等5只标的符合入场条件</li>
         <li><b>回避标的：</b>跌破MA20的跨境ETF（如纳指ETF、标普500ETF、恒生科技ETF），均线之下不抄底</li>
         <li><b>网格提示：</b>当前5只宽基ETF满足网格条件，但需自行核实对应指数PE分位是否&lt;30%</li>
@@ -935,7 +935,7 @@ footer {
 </div>
 
 <footer>
-    ETF四引擎轮动系统 ｜ 数据来源：新浪财经 ｜ 生成时间：2026-12-11 11:23:04<br>
+    ETF四引擎轮动系统 ｜ 数据来源：新浪财经 ｜ 生成时间：2026-12-12 08:50:04<br>
     告别情绪博弈，构建你的系统化交易控制室
 </footer>
 
